@@ -4,6 +4,7 @@ import Expense from "../models/Expense.js"
 export const setBudget = async (req,res) => {
     try{
         const { amount } = req.body;
+        
 
         let budget = await Budget.findOne();
 
